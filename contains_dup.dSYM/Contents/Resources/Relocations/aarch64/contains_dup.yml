@@ -1,0 +1,5 @@
+---
+triple:          'arm64-apple-darwin'
+binary-path:     '/Users/chuymtz14/Documents/GitHub/Interview-practice/contains_dup'
+relocations:     []
+...
